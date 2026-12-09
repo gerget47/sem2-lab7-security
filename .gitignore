@@ -1,2 +1,5 @@
 /.idea/
 /spring-auth.iml
+/target/
+/logs/
+/.env
